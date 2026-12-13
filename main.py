@@ -5,7 +5,7 @@ Writes the one-line excuse to entry.txt in MAKEFUN_OUTPUT_DIR.
 
 import os
 
-LINE = "Sorry I'm late; I got here at 8:55 for the 9 o'clock, panicked, and circled the block until I was respectably late."
+LINE = "Sorry I'm late; I held the door for 37 people, security thanked me for covering his shift, and I don't even work here."
 
 
 def main() -> None:
